@@ -26,7 +26,7 @@ I triage large security datasets, map adversary behavior to MITRE ATT&CK, and tr
 
 ### 🧪 Featured Projects
 
-**🔬 Home Cybersecurity Lab** *(in progress — see pinned repo)*
+**🔬 [Home Cybersecurity Lab]((https://github.com/chrispoosuntisumpun/home-cybersecurity-lab)** *(in progress — see pinned repo)*
 Proxmox-hosted Security Onion (Suricata, Zeek, Elastic Stack) paired with a VirtualBox Active Directory environment and a Kali Linux attack range. Simulated MITRE ATT&CK techniques (credential dumping, brute force, obfuscated PowerShell) end-to-end, authored and validated 3 custom Sigma detection rules, and confirmed EDR alerting — with a full build log and troubleshooting journal documenting real infrastructure problems and fixes.
 
 **🕵️ Ransomware Forensic Investigation & Incident Response**
