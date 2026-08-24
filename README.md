@@ -13,7 +13,7 @@
 
 ### 🔎 About Me
 
-I'm a Cybersecurity Analytics and Operations graduate from Penn State, building hands-on skill in **SOC operations, digital forensics, and threat intelligence** through coursework, independent projects, and a self-built home SIEM/AD lab. My Law and Policy concentration adds a compliance lens (NIST, CIRCIA, CFAA, GLBA) to my technical work.
+I'm a Cybersecurity Analytics and Operations graduate from Penn State, building hands-on skill in **SOC operations, digital forensics, and threat intelligence** through coursework, independent projects, and a self-built home SIEM/AD lab. My Law and Policy concentration adds a compliance lens to my technical work.
 
 I triage large security datasets, map adversary behavior to MITRE ATT&CK, and translate technical risk into guidance that both technical and non-technical stakeholders can act on.
 
